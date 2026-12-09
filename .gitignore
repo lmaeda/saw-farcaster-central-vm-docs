@@ -1,0 +1,10 @@
+# Markdown files whose names start with the number 0 (kept local, not published)
+00-operating-model.md
+00-plan.md
+05-lint-report.md
+
+# Unredacted screenshots: contain tenant, agent, user and e-mail details (internal only)
+images/_unredacted-internal-only/
+
+# macOS metadata
+.DS_Store
